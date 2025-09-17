@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title><%= title %></title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      background: #f9fafc;
+      color: #333;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .user-info {
+      font-size: 0.9rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    /* Services Section */
+    .services-section {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .service-card h2 {
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    .service-card p {
+      color: #666;
+      font-size: 1rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #1a1a1a;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav>
+    <div>
+      <a href="/">Home</a>
+      <a href="/about">About</a>
+      <a href="/service">Services</a>
+    </div>
+    <div class="user-info">
+      <% if (user) { %>
+        Logged in as <strong><%= user %></strong> (<a href="/logout" style="color: #ffd700;">Logout</a>)
+      <% } else { %>
+        <a href="/login">Login</a> | <a href="/register">Register</a>
+      <% } %>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Our IT Services</h1>
+    <p>Empowering your business with innovative technology solutions</p>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section">
+    <div class="service-card">
+      <h2>Web Development</h2>
+      <p>We build responsive, modern, and scalable websites tailored to your business needs.</p>
+    </div>
+    <div class="service-card">
+      <h2>Mobile App Development</h2>
+      <p>Our team delivers cross-platform and native apps for seamless user experiences.</p>
+    </div>
+    <div class="service-card">
+      <h2>SEO & Digital Marketing</h2>
+      <p>Boost your online visibility and attract more customers with proven marketing strategies.</p>
+    </div>
+    <div class="service-card">
+      <h2>Cloud Solutions</h2>
+      <p>Migrate, manage, and optimize your business on secure, scalable cloud platforms.</p>
+    </div>
+    <div class="service-card">
+      <h2>IT Consulting</h2>
+      <p>Expert advice and planning to help you adopt the right technology for growth.</p>
+    </div>
+    <div class="service-card">
+      <h2>Cybersecurity</h2>
+      <p>Protect your data and infrastructure with enterprise-grade security solutions.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; <%= new Date().getFullYear() %> Your IT Company. All rights reserved.
+  </footer>
+</body>
+</html>

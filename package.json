@@ -1,0 +1,19 @@
+{
+  "name": "node_login_mongo_project",
+  "version": "1.0.0",
+  "description": "Node + Express example with Home/About/Service and MongoDB-backed Login/Register",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "generated-by-chatgpt",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "body-parser": "^1.20.2",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "mongoose": "^8.0.0"
+  }
+}
